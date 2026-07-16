@@ -7,8 +7,8 @@ import matplotlib.pyplot as plt
 from io import BytesIO
 import xlsxwriter
 
-st.set_page_config(page_title="PK Similarity Analyzer", layout="wide")
-st.title("🧬 PK Similarity Analyzer")
+st.set_page_config(page_title="Profile Similarity Analyzer", layout="wide")
+st.title("🧬 Profile Similarity Analyzer")
 st.caption("Upload your PK data (Analyte, SubjectID, Time, Concentration) and get a full Excel report with graphs, proportionality factors, and cross-analyte comparison.")
 
 corr_thresh = st.sidebar.slider("Correlation Threshold", 0.90, 0.999, 0.99, 0.001, format="%.3f")
